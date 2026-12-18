@@ -31,13 +31,16 @@ Specify the processing steps to be performed. These options can be selected inde
 *   **FastQC:** Generate a FastQC report to assess read quality.
 *   **Align:** Align reads to a reference genome using Bowtie2.
 *   **Paired Filter:**  Synchronize paired-end reads using Fastq-Pair.
-*   **Hostile:** Remove human reads from the data. This option utilizes either Bowtie2 (for short reads) or Minimap2 (for long reads) for alignment and supports paired or unpaired FASTQ files, both compressed and uncompressed.
+*   **Host Removal:** Remove host species reads from the data. This option utilizes either Bowtie2 (for short reads) or Minimap2 (for long reads) for alignment and supports paired or unpaired FASTQ files, both compressed and uncompressed.
 
 **3. Parameters:**
 
 *   **Output Folder:** Specify the workspace folder where the results will be stored.
 *   **Output Name:** Provide a unique name to identify the analysis results.
 *   **Target Genome (for Alignment):**  Select the reference genome for read alignment.
+*   **Aligner (for Host Removal):**  Select the aligner for host read filtering with Hostile. Bowtie2 should be selected for short-read files, and Minimap2 should be selected for long read files.
+*   **Supported Host Species (for Host Removal):**  Select the desired host species index to use for host read filtering with Hostile.
+
 
 ## Service Outputs
 
