@@ -13,6 +13,50 @@ This service helps researchers assess read quality, trim adapters and low-qualit
 *   **Paired-End Read Synchronization:** Employ Fastq-Pair to ensure proper synchronization of paired-end reads, addressing issues with unordered sequences or missing mates that can hinder downstream analyses like genome assembly.
 *   **Host Read Removal:** Utilize Hostile to eliminate reads originating from the host organism, enhancing the analysis of microbial or other target sequences in complex samples.
 
+Below, the host removal options supported by this services is listed. These options include 3 human read removal options, and 39 unique species to select from. 
+| Species Scientific Name | Species Common Name | Notes |
+|---|---|---|
+| *Homo sapiens* | Human - Hostile Standard | Default option - runs Hostile using the tools' default human-t2t-hla index.|
+| *Homo sapiens* | [Human - GRCh38](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/) |  |
+| *Homo sapiens* | Human - Complete | When selected, this option will first filter sample data against Human - Hostile Standard. Cleaned reads are then passed to a second run against Human - GRCh38.|
+| *Anas platyrhynchos* | [Duck](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_047663525.1/) |  |
+| *Bos taurus* | [Cow](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002263795.3/) |  |
+| *Bubalus bubalis* | [Water buffalo](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_019923935.1/) |  |
+| *Caenorhabditis elegans* | [C. elegans](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002985.6/) |  |
+| *Callithrix jacchus* | [Marmoset](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_049354715.1/) |  |
+| *Canis lupus familiaris* | [Dog](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_014441545.1/) |  |
+| *Capra hircus* | [Goat](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001704415.2/) |  |
+| *Chlorocebus sabaeus* | [Vervet](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_047675955.1/) |  |
+| *Danio rerio* | [Zebrafish](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_049306965.2/) |  |
+| *Desmodus rotundus* | [Common vampire bat](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_022682495.2/) |  |
+| *Drosophila melanogaster* | [Fruit fly](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001215.4/) |  |
+| *Eptesicus fuscus* | [Big brown bat](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_027574615.1/) |  |
+| *Equus caballus* | [Horse](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_041296265.1/) |  |
+| *Felis catus* | [Cat](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018350175.1/) |  |
+| *Gallus gallus* | [Chicken](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016699485.2/) |  |
+| *Gorilla gorilla gorilla* | [Western lowland gorilla](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_029281585.2/) |  |
+| *Macaca fascicularis* | [Crab-eating macaque](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_037993035.2/) |  |
+| *Macaca mulatta* | [Rhesus macaque](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_049350105.2/) |  |
+| *Meleagris gallopavo* | [Turkey](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_905368555.1/) |  |
+| *Miniopterus natalensis* | [Natal long-fingered bat](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_054644295.1/) |  |
+| *Molossus molossus* | [Pallas's mastiff bat](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_014108415.1/) |  |
+| *Mus musculus* | [Mouse](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001635.27/) |  |
+| *Mustela putorius furo* | [Ferret](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_011764305.1/) |  |
+| *Myotis lucifugus* | [Little brown bat](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000147115.1/) |  |
+| *Oryctolagus cuniculus* | [Rabbit](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_051225735.1/) |  |
+| *Ovis aries* | [Sheep](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016772045.2/) |  |
+| *Pan paniscus* | [Bonobo](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_029289425.2/) |  |
+| *Pan troglodytes* | [Chimpanzee](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_028858775.2/) |  |
+| *Papio anubis* | [Olive baboon](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_008728515.1/) |  |
+| *Phyllostomus discolor* | [Pale spear-nosed bat](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_004126475.2/) |  |
+| *Pongo abelii* | [Sumatran orangutan](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_028885655.2/) |  |
+| *Pongo pygmaeus* | [Bornean orangutan](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_028885625.2/) |  |
+| *Pteropus alecto* | [Black flying fox](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000325575.1/) |  |
+| *Rattus norvegicus* | [Rat](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_036323735.1/) |  |
+| *Rhinolophus ferrumequinum* | [Greater horseshoe bat](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_004115265.2/) |  |
+| *Rousettus aegyptiacus* | [Egyptian fruit bat](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_014176215.1/) |  |
+| *Sus scrofa* | [Pig](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_054392235.1/) |  |
+| *Vulpes vulpes* | [Red fox](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_048418805.1/) |  |
 ## Service Inputs 
 
 The Fastq Utilities service accepts a variety of inputs to accommodate different data sources and analysis needs:
@@ -31,13 +75,16 @@ Specify the processing steps to be performed. These options can be selected inde
 *   **FastQC:** Generate a FastQC report to assess read quality.
 *   **Align:** Align reads to a reference genome using Bowtie2.
 *   **Paired Filter:**  Synchronize paired-end reads using Fastq-Pair.
-*   **Hostile:** Remove human reads from the data. This option utilizes either Bowtie2 (for short reads) or Minimap2 (for long reads) for alignment and supports paired or unpaired FASTQ files, both compressed and uncompressed.
+*   **Host Removal:** Remove host species reads from the data. This option utilizes either Bowtie2 (for short reads) or Minimap2 (for long reads) for alignment and supports paired or unpaired FASTQ files, both compressed and uncompressed.
 
 **3. Parameters:**
 
 *   **Output Folder:** Specify the workspace folder where the results will be stored.
 *   **Output Name:** Provide a unique name to identify the analysis results.
 *   **Target Genome (for Alignment):**  Select the reference genome for read alignment.
+*   **Aligner (for Host Removal):**  Select the aligner for host read filtering with Hostile. Bowtie2 should be selected for short-read files, and Minimap2 should be selected for long read files.
+*   **Supported Host Species (for Host Removal):**  Select the desired host species index to use for host read filtering with Hostile.
+
 
 ## Service Outputs
 
@@ -64,9 +111,10 @@ The service generates various output files depending on the selected pipeline op
 *   **`xxx_1.paired.fq.gz` / `xxx_2.paired.fq.gz`:** Synchronized paired-end FASTQ files, ensuring each read has a corresponding mate in the paired file.
 *   **`xxx_meta.txt`:**  A report file providing details about the paired filtering process.
 
-**Hostile:**
+**Host Removal:**
 
-*   **`nonhuman_*.fastq.gz`**: Output files containing reads identified as non-human.
+*   **`cleaned_*.fastq.gz`**: Output files containing reads identified as non-host.
+*   **`hostile_log.txt`**: A log containing hostile's terminal outputs. 
 
 **Common Output Files:**
 
