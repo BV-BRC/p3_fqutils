@@ -111,9 +111,10 @@ The service generates various output files depending on the selected pipeline op
 *   **`xxx_1.paired.fq.gz` / `xxx_2.paired.fq.gz`:** Synchronized paired-end FASTQ files, ensuring each read has a corresponding mate in the paired file.
 *   **`xxx_meta.txt`:**  A report file providing details about the paired filtering process.
 
-**Hostile:**
+**Host Removal:**
 
-*   **`nonhuman_*.fastq.gz`**: Output files containing reads identified as non-human.
+*   **`cleaned_*.fastq.gz`**: Output files containing reads identified as non-host.
+*   **`hostile_log.txt`**: A log containing hostile's terminal outputs. 
 
 **Common Output Files:**
 
