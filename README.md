@@ -15,9 +15,9 @@ This service helps researchers assess read quality, trim adapters and low-qualit
 
 | Species Scientific Name | Species Common Name | Notes |
 |---|---|---|
-| *Homo sapiens* | Human - Hostile Standard |  |
+| *Homo sapiens* | Human - Hostile Standard | Default option - runs Hostile using the tools' default human-t2t-hla index.|
 | *Homo sapiens* | [Human - GRCh38](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/) |  |
-| *Homo sapiens* | Human - Complete |  |
+| *Homo sapiens* | Human - Complete | When selected, this option will first filter sample data against Human - Hostile Standard. Cleaned reads are then passed to a second run against Human - GRCh38.|
 | *Anas platyrhynchos* | [Duck](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_047663525.1/) |  |
 | *Bos taurus* | [Cow](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002263795.3/) |  |
 | *Bubalus bubalis* | [Water buffalo](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_019923935.1/) |  |
