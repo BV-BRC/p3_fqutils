@@ -13,6 +13,7 @@ This service helps researchers assess read quality, trim adapters and low-qualit
 *   **Paired-End Read Synchronization:** Employ Fastq-Pair to ensure proper synchronization of paired-end reads, addressing issues with unordered sequences or missing mates that can hinder downstream analyses like genome assembly.
 *   **Host Read Removal:** Utilize Hostile to eliminate reads originating from the host organism, enhancing the analysis of microbial or other target sequences in complex samples.
 
+Below, the host removal options supported by this services is listed. These options include 3 human read removal options, and 39 unique species to select from. 
 | Species Scientific Name | Species Common Name | Notes |
 |---|---|---|
 | *Homo sapiens* | Human - Hostile Standard | Default option - runs Hostile using the tools' default human-t2t-hla index.|
